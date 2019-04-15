@@ -1,6 +1,8 @@
 # m{A.I.} have a drink
 
-![](https://github.com/uog-mai/automated-bar/blob/develop/assets/Logo.PNG)
+<p align="center">
+<img src="https://github.com/uog-mai/automated-bar/blob/develop/assets/FullLogo.png" ">
+</p>
 
 m{A.I} seeks to develop a novel automated bar technology capable of providing accurate, reliable results while undercutting the expensive novelty systems seen today. Our system can provide the following features in a small package suitable for a variety of use cases:
 
