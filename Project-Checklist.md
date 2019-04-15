@@ -55,5 +55,7 @@ would like it and share it?
 context of the problem given and evaluation of
 it.
 
-21. Originality of the project, impact, usefulness and
-able to demonstrate realtime performance.
+_21. Originality of the project, impact, usefulness and
+able to demonstrate realtime performance._
+
+An automated bar is not a novel concept, several versions can be viewed online, however each version found in our research has failed in one of our two key criteria: it is either not affordable, or it is not accurate enough to be marketable. Our system solves both of these problems, with its BOM cost of under £75 and commercial components giving it comparable accuracy in the drinks it dispenses. 
