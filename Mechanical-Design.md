@@ -19,6 +19,8 @@ The servo mounting and plunger attachment needed to be 3D printed. These allowed
 
 # Load Cell
 
+![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/PlateRendering.PNG)
+
 Load cells need to be very rigidly mounted in order to provide accurate measurements of any stain applied. The load cell needed to be attached to cup holder and the frame. The cup holder was a carbon fiber plate epoxied to one end of the load cell and the other end of the load cell was bolted to the frame. 
 
 # Cup Placement
