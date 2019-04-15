@@ -6,4 +6,4 @@
     * [Electronic Design](https://github.com/uog-mai/automated-bar/wiki/Electronic-Design)
 * [Software design](https://github.com/uog-mai/automated-bar/wiki/Software-Design)
 * [Project Management](https://github.com/uog-mai/automated-bar/wiki/Project-Management)
-* [Project checklist] (https://github.com/uog-mai/automated-bar/wiki/Project-Checklist)
+* [Project checklist](https://github.com/uog-mai/automated-bar/wiki/Project-Checklist)
