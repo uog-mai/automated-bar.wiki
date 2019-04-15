@@ -1,5 +1,5 @@
 ## Roles
-Traditionally the optimum way of organising and completing projects is to assign dedicated roles to each individual that have little overlap. This reduces overhead in task management organisation and also allows users to specialise in their domain segregating and minimising amount of knowledge and skills that others. This project was designed using modular philosophy that is pervasive throughout team roles, task management, code structure, electrics and more.
+Traditionally the optimum way of organising and completing projects is to assign dedicated roles to each individual that have little overlap. This reduces overhead in task management organisation and also allows users to specialise in their domain segregating and minimising amount of knowledge and skills that others. This project was designed using modular philosophy that is pervasive throughout team roles, task management, code structure, electronics and more.
 
 Roles were assigned to the following:
 
