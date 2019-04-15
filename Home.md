@@ -1,7 +1,13 @@
 # m{A.I.} have a drink
 
-## 1. The idea
-Automated drink-dispensing and mixing robots have existed within the hobbyist community for some time, but typically rely on large structures, belt-driven platforms, and a high component cost. Due to this, few systems have been integrated to the marketplace and exist mainly as a novelty item. By reducing the cost of such a system, a far greater market capitalisation can be gained, increasing the use cases from one-off systems to the staff-assistance and even consumer markets.
+![](https://github.com/uog-mai/automated-bar/blob/develop/assets/Logo.PNG)
 
-## 2. Our implementation
-By integrating COTS (commercial off-the-shelf) components, stock-material construction, and 3D printing, we have produced a blah blah blah
+m{A.I} seeks to develop a novel automated bar technology capable of providing accurate, reliable results while undercutting the expensive novelty systems seen today. Our system can provide the following features in a small package suitable for a variety of use cases:
+
+* Google Assistant integration for hassle-free ordering
+* Extensive crawled database of recipes
+* Low BOM cost utilising COTS and 3D printed components
+
+## How to get started
+Our GitHub page includes all the design files you will need to build your own system. You can find every model for the full assembly in our [Hardware section](https://github.com/uog-mai/automated-bar/tree/master/Hardware), and the documented code to make it all work with the [Software](https://github.com/uog-mai/automated-bar/tree/master/Software). For our full assembly guide you can also follow our Instructables guide [here](https://www.instructables.com/id/Automated-Bar/?fbclid=IwAR0AKAj9MLu3KJPbv6vrdRD0K1DYq_I09YVgrShlGKu-1wOCFk4BWuHJ_Dg)
+
