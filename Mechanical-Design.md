@@ -1,8 +1,13 @@
 # Frame
 
-The frame is constructed from aluminium and 90 degree brackets. This created a study structure to withstand the load of holding several liters of liquid and was easy to assemble. The extrusion beams allowed the drinks to be simply clamped around the frame evenly.
+![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/FrameFront.jpg)
+![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/CornerBracket.jpg)
+
+The frame is constructed from aluminium extrusion and 90 degree brackets. This created a study structure to withstand the load of holding several liters of liquid and was easy to assemble. The extrusion beams allowed the drinks to be simply clamped around the frame evenly.
 
 # Drink Mounting
+
+![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/Clamp.jpg)
 
 Mounting the drinks to frame was done by using clamps designed to connect to optics and the top of a bottle. These were distributed around the edges of the frame. The optics needed to be modified to be operated by a micro servo, the lower housing and main spring need to be removed.
 
