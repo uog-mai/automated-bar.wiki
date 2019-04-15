@@ -6,7 +6,9 @@ Roles were assigned to the following:
 ***
 
 **Electronics Design and CAD** : [petemfleming](https://github.com/petemfleming)
+
 **GUI and Frame Construction** : [jrmars](https://github.com/jrmars)
+
 **Software and GitHub** : [eddymj96](https://github.com/eddymj96)
 
 ***
