@@ -7,6 +7,13 @@ For easiest building, use Inventor to refer to our CAD model and see the full de
 
 ![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/FullFrameRendering.PNG)
 
+## You will need:
+
+* 3D-Printer
+* Dremel or bandsaw (Optional, if carbon fibre is used)
+* Screwdriver
+* Sandpaper
+
 ## Components
 The full mechanical BOM is given below:
 
@@ -51,3 +58,31 @@ The off-the-shelf optics require a small modification to interface with the serv
 9. Attach the optics to the stands and clamp them to the frame evenly spaced out to avoid any uneven loads.
 
 After checking everything feels sturdy and tightened, your mechanical design is complete! 
+
+# Electronic build
+
+![](https://github.com/uog-mai/automated-bar/blob/develop/assets/IMG_20190403_172130.jpg)
+
+Full PCB files and schematics can be found in the CircuitMaker project, and the final board's Gerber files [here.](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/Electronics/Gerbers.zip)
+
+## You will need
+* Soldering iron with precision tip
+* Tweezers
+* Microscope
+* Solder (thinner the better)
+* Tack flux (optional, but useful)
+
+## Build
+1. Manufacture the PCB designs either yourself or through a supplier, a soldermask finish is highly recommended due to the 0402 network resistors
+
+2. Work through each of the ICs, positioning them under the microscope, tacking a corner, and using a dragging technique with flux applied to connect each side of pins
+
+3. Work through the passives, tacking down with flux before adding a spot of solder to each side
+
+_Note: As the components used throughout are small, take care to not overheat the solder joints. If they begin to look clouded or peak up as you remove the iron, clean your tip, apply a dab of flux to the components, and reflow the affected joints_
+
+4. Solder the through hole components
+
+5. Check for continuity errors between power and ground rails or bridged pins on the ICs, and if all clear...
+
+Finished! Place your shield on top of your Raspberry Pi, follow our software install instructions, and you're on your way to drunkenness!
