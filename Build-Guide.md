@@ -1,1 +1,1 @@
-blahblah instructables
+For full build instructions please visit our instructables project [here](https://www.instructables.com/id/Automated-Bar/).
