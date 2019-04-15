@@ -24,23 +24,26 @@ Schematic design and PCB layout were both achieved with the use of Altium's open
 
 Standard component selection and placement practices were adopted throughout the design. All component supply lines were decoupled locally with both 100nF and bulk capacitance, and ESD protection resistors were provided on user-facing pins. Surface mount components were used throughout, defaulting to 0402 when applicable, with all ceramic capacitors specified to 25V to prevent derating. The preferred supplier was Onecall Farnell, with criteria meeting stock selected by price, stock, and minimum order quantities.
 
-### Shield
-
 The vast majority of the produced circuitry was placed on a shield fitted to the Raspberry Pi, with decoupling and limiting/feedback passives for the proximity sensor placed on an auxiliary board:
 
-SHIELD IMAGE
+### Shield
+![Alt text](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/ShieldSchematic.PNG)
 
-PROXIMITY IMAGE
+### Proximity board
+![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/SensorSchematic.PNG)
+
 
 # PCB design
 
 The shield PCB was chosen to be manufactured externally, utilising the low-cost low-quantity prototyping service by JLCPCB. This allowed for standard 10mil trace widths along signal paths, 0.3/0.6mm vias throughout, and a solder-mask and silkscreen finish to aid hand-fabrication. The final board was a 2-layer, 1.0mm thickness, with ground planes poured on both sides. Right angled connectors allow for low-profile mounting of the Pi on the frame, with all non-test connections placed on the board's perimeter.
 
-shield
+### Shield PCB
+![Alt text](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/ShieldRendering.PNG)
 
 The proximity board was produced in line with recommended layouts and previous hobby-grade designs. As such, performance was guaranteed and the design could quickly be inserted into the system. Due to the lack of complexity of the piece, it was chosen to be manufactured in-house at the University of Glasgow, with an un-finished copper exterior.
 
-prox board
+### Proximity sensor PCB
+![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/SensorRendering.PNG)
 
 For full details of the electronic design and the bill of materials utilised the CircuitMaker projects are available under Creative Commons license within the community hub:
 
