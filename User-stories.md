@@ -1,0 +1,1 @@
+![](https://github.com/uog-mai/automated-bar/blob/develop/assets/User.png)
