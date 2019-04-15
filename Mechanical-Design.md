@@ -9,27 +9,23 @@ The frame is constructed from aluminium extrusion and 90 degree brackets. This c
 
 ![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/Clamp.jpg)
 
-Mounting the drinks to frame was done by using clamps designed to connect to optics and the top of a bottle. These were distributed around the edges of the frame. The optics needed to be modified to be operated by a micro servo, the lower housing and main spring need to be removed.
+Mounting the drinks to frame was done by using COTS clamps designed to connect to optics and support the top of each bottle, which were distributed around the edges of the frame to spread the resultant load. The optics needed to be modified to be operated by a micro servo, the lower housing and main spring need to be removed. In order to attach the custom components, the optics were modified to remove their lower plastic housing and primary spring.
 
 # Servo Mounting & Plunger
 
 ![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/OpticRendering.PNG)
 
-The servo mounting and plunger attachment needed to be 3D printed. These allowed the servo to be connected close to the base of the optic directly above the plunger. The plunger clip is required to provide a hole through which a strut can be connected to the servo arm.
+For mounting the servos a friction fit part was designed around the optics lower half. Alignment grooves were added to the designed part and maintained the servos placement on each dispenser. Through this, the servo armature rotated in line with the lower plunger, and by adding a compliance-fit clasp to such, a metal strut between them allowed the servo to actuate the optic mechanism.
 
 # Load Cell
 
 ![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/PlateRendering.PNG)
 
-Load cells need to be very rigidly mounted in order to provide accurate measurements of any stain applied. The load cell needed to be attached to cup holder and the frame. The cup holder was a carbon fiber plate epoxied to one end of the load cell and the other end of the load cell was bolted to the frame. 
-
-# Cup Placement
-
-The cup has to be placed so that the user can access the cup and the PVC tubes from each of the optics are not too long so as to trap the liquid inside. This also need to be flat and attached to the load cell securely to record accurate measurements. A square carbon fiber plate was made to hold the cup and attach to the load cell, a section of the frame extends from the base so that the cup can be placed centrally within the frame.   
+For placement of the load cell below the cup, a rigid system was required to prevent imprecise placement resulting in varied torques on the cell and thus an inconsistent resulting strain. A PLA mounting was designed to provide flush connection to the load-end threads and upon this an 80x80mm carbon fibre plate was epoxied. The other end of the cell was then mounted to the lower frame through the M5 threads provided.
 
 # Proximity Sensor
 
 ![](https://github.com/uog-mai/automated-bar/blob/develop/Hardware/assets/Proximity.jpg)
 
-The proximity sensor is required to be placed near to where the cup is placed, and facing in the direction of the cup. A 3D printed bracket was designed to hold the sensor behind the cup plate.
+The proximity sensor selected has a range of 5-50mm, and requires free, unvarying space within that range save for the target cup. As such, a PLA mount was designed to slide into the central groove of the frame extrusion, with the circuit board supported on 4 nylon standoffs atop it. This system allowed for tuning of the sensor placement, while keeping it high enough to prevent false detection of the CF plate. 
 
