@@ -38,6 +38,14 @@ PYBIND11_MODULE(libextension, m)
 }
 
 ```
+
+```python
+
+import libextension
+
+libextension.dispense_drink("Rum", 30)
+
+```
 ***
 
 ## Firmware
