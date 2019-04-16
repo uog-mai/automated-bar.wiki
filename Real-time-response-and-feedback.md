@@ -1,8 +1,4 @@
 
-## Pins
-
-Due to the c
-
 ## Filter
 
 The HX711 sensor will often read rogue values that will return poor average values and cause problems with the drinks being 'ready' when there was a spiked value. Thus a small mean trim function was integrated to the ```HX711.cpp``` library to remove this in real time.
@@ -28,8 +24,6 @@ long HX711::read_trimmed_avg(int times) {
 
 ```
 ***
-
-## I2C
 
 ## Multi-Threading vs Sequence
 
