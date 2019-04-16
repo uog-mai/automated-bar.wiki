@@ -34,11 +34,10 @@ bool dispense_drink(){
 PYBIND11_MODULE(libextension, m) 
 {
     m.def("dispense_drink", &dispense_drink, "A function which serves a desired drink");
-    m.def("replace_drink", &replace_drink, "A function which replaces a drink at a certain position with a new one");
 }
 
 ```
-
+***
 ```python
 
 import libextension
