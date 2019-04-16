@@ -67,6 +67,41 @@ const int reading = digitalRead(target_pin)
 
 ### Pca9685 
 
+```Pca96585``` is a library for the 16 channel I2C servo driver. It incorporates the ```wiringPi``` across ``I2C`` protocol to map a single PWM pin to multiple servos. 
+
+**Example**
+***
+```c++
+#include <wiringPi.h>
+#include <wiringPiI2C.h>
+#include "pca9685.h"
+
+const unsigned int m_RPI_pwm_pin = 300;
+
+//Setting up the pca9685
+const int pca_setup = pca9685Setup(m_pin_base, 0x40, m_freq);
+
+//Setting up the PWM pin
+pca9685PWMReset(pca_setup);
+pinMode(m_RPI_pwm_pin, PWM_OUTPUT);
+
+//Writing to the pin
+pwmWrite(m_pin_base + m_pin_num , m_pwm_on);
+
+```
+***
+
 ### HX711
 
-### QT
+```HX711``` is the library for the HX711 sensor that is used to measure the weight of the fluid being dispensed. 
+
+**Example**
+***
+```c++
+#include <HX711.h>
+
+HX711 scale; // Default constructor was modified to correct pins
+const float reading = scale.read_trimmed_avg(); // read weight
+
+```
+***
