@@ -105,3 +105,11 @@ const float reading = scale.read_trimmed_avg(); // read weight
 
 ```
 ***
+
+## Acknowledgements
+
+A full list of all the acknowledgements can be found in the following:
+
+* [HX711](https://github.com/aguegu/ardulibs/tree/master/hx711)
+* [Pca9685](https://github.com/Reinbert/pca9685)
+* [wiringPi](http://wiringpi.com/)
